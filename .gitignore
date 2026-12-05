@@ -1,0 +1,5 @@
+.env
+env/
+.venv/
+.redis-data/
+__pycache__/
